@@ -1,3 +1,6 @@
+### THIS IS AN ARCHIVE OF AN OLD REPOSITORY, IT PRESERVES THE FILES, BUT NOT THE COMMITS
+### THIS HAS NOT BEEN MAINTAINED SINCE LATE 2024, AND ONLY WORKS ON PATCH 15D OF ULTRAKILL
+
 [![Discord](https://img.shields.io/badge/discord-server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/USpt3hCBgn)
 [![Support](https://img.shields.io/badge/Buy%20Me%20a-Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee)](https://www.buymeacoffee.com/adidev)
 [![License](https://img.shields.io/github/license/xzxADIxzx/Join-and-kill-em-together?style=for-the-badge)](https://github.com/xzxADIxzx/Join-and-kill-em-together/blob/main/LICENSE)
